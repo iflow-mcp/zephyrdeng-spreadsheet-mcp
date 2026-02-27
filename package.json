@@ -1,5 +1,5 @@
 {
-  "name": "@zephyr-mcp/spreadsheet",
+  "name": "@iflow-mcp/zephyrdeng-spreadsheet",
   "version": "1.0.1",
   "description": "MCP Server for spreadsheet operations",
   "main": "dist/server.js",
